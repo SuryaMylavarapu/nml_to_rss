@@ -36,6 +36,14 @@ chmod +x djnml_to_rss.py
 
 ## Usage
 
+### Quick Start with Sample File
+
+Try the converter with the included example:
+
+```bash
+python3 djnml_to_rss.py examples/sample.nml -o output.rss
+```
+
 ### Basic Usage
 
 ```bash
@@ -70,15 +78,17 @@ python3 djnml_to_rss.py input.nml \
 ## Example
 
 ```bash
-# Convert a Dow Jones NML file to RSS
-python3 djnml_to_rss.py sample.nml -o feed.rss
+# Convert a Dow Jones NML file to RSS using the sample file
+python3 djnml_to_rss.py examples/sample.nml -o feed.rss
 
 # Output:
-# Parsing DJNML file: sample.nml
+# Parsing DJNML file: examples/sample.nml
 # Found 1 article(s)
 #   1. USA250: The Business of Work (A Special Report)...
 # RSS feed written to: feed.rss
 ```
+
+The `examples/` directory contains a sample DJNML file (Wall Street Journal article about the history of work in America) that you can use to test the converter.
 
 ## RSS Feed Structure
 

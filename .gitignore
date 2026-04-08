@@ -38,6 +38,9 @@ ENV/
 nml_inputs/
 rss_outputs/
 
+# But include example files
+!examples/*.nml
+
 # OS
 .DS_Store
 Thumbs.db
